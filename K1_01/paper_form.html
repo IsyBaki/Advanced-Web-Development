@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Conference Paper Submission</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="register.js" defer></script>
+</head>
+
+<body>
+    <h1 class="page-title">Conference Paper Submission</h1>
+    <div class="form-container">
+        <p>Welcome to the Uni Hildesheim Conference. Please submit your paper using this form.</p>
+
+        <form id="paperForm" onsubmit="return validation();" enctype="multipart/form-data" novalidate>
+
+            <fieldset class="paper-info">
+                <legend>Paper Information</legend>
+
+                <label for="title">Paper Title:</label><br>
+                <input type="text" id="title" name="title" minlength="5" maxlength="100">
+                <div class="error-message" id="error-title"></div><br><br>
+
+                <label for="abstract">Abstract:</label><br>
+                <textarea id="abstract" name="abstract" rows="5" cols="50" minlength="50" maxlength="1000"></textarea>
+                <div class="error-message" id="error-abstract"></div><br><br>
+
+                <label for="keywords">Keywords (comma-separated):</label><br>
+                <input type="text" id="keywords" name="keywords">
+                <div class="error-message" id="error-keywords"></div><br><br>
+            </fieldset>
+
+            <fieldset class="author-info">
+                <legend>Author Information</legend>
+
+                <div id="authors-container">
+                    <div class="author-entry">
+                        <label for="author1">Author Name:</label><br>
+                        <input type="text" id="author1" name="author[]" minlength="5" maxlength="100">
+                        <div class="error-message" id="error-author1"></div><br><br>
+
+                        <label for="affiliation1">Affiliation:</label><br>
+                        <input type="text" id="affiliation1" name="affiliation[]" minlength="10" maxlength="100">
+                        <div class="error-message" id="error-affiliation1"></div><br><br>
+
+                        <label for="email1">Email:</label><br>
+                        <input type="email" id="email1" name="email[]">
+                        <div class="error-message" id="error-email1"></div><br><br>
+                    </div>
+                </div>
+
+                <button type="button" onclick="addAuthor()">Add Author</button>
+                <button type="button" onclick="removeAuthor()">Remove Last Author</button>
+            </fieldset>
+
+            <fieldset class="file-upload">
+                <legend>Upload</legend>
+
+                <label for="file">Upload PDF:</label><br>
+                <input type="file" id="file" name="file" accept=".pdf">
+                <div class="error-message" id="error-file"></div><br><br>
+            </fieldset>
+
+            <div class="button-container">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+
+</html>

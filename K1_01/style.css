@@ -1,0 +1,81 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(154, 185, 189);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+
+}
+/* Title*/
+.page-title {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* stylw for the form container */
+.form-container {
+background-color: rgb(224, 219, 219);
+padding: 30px 40px;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgb(0, 0, 0, 0,2);
+max-width: 500px;
+width: 100%;
+margin-bottom: 30px;
+
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007acc;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: opacity 0.3s;
+}
+
+button[type="reset"] {
+    background-color: red;
+}
+
+button:hover {
+    opacity: 0.5;
+}
+
+/* Buttons zentrieren */
+.button-container {
+    text-align: center;
+}
+
+#output{
+    color: rgb(23, 236, 23);
+    font-weight: bold;
+    font-size: 1.5em;
+}
+/* Error message*/
+.error-message {
+    color: rgb(219, 62, 62);
+    font-size: 14px;
+    margin-top: 2px;
+}
+
+
+
+/* for the confirmation page*/
+.confirmation-page h1{
+    color: green;
+    font-size: 56px;
+    font-weight: bold;
+
+}
+.confirmation-page p {
+    color: green;
+    font-size: 24px;
+}
